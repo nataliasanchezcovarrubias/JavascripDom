@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio5</title>
+    <style>
+        #text{
+            color: white;
+            margin-top: 30px;
+            margin-left: 400px;
+        }
+         #regreso a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+        #regreso{
+            margin-top: 30px;
+            margin-left: 550px;
+        }
+
+        body{
+            background-color: rgb(255, 136, 0);
+            background-image: url('images/calabaza1.jpg');
+            background-size: contain; 
+            
+        }
+
+    </style>
+     <script>
+        let sumacion = 0;
+        function Suma() {
+            sumacion++;
+            document.getElementById("sumacion").innerText = sumacion;
+        }
+    </script>
+</head>
+<body>
+    <section id="regreso">
+        <a href="index.html">Regresar al Inicio</a>
+        </section>
+
+        <section id="text">
+            <h1 > Ejercicio 5: Contador de clics 🕯️ </h1> </h1>
+
+            <h1>Da clic</h1>
+        
+            <p>Numeros de clics que hicistes:</p>
+            <div id="sumacion">0</div>
+            
+            <button onclick="Suma()">Haz clic</button>
+        </section>
+        
+        
+</body>
+</html>

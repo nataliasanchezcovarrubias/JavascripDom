@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio3</title>
+    <style>
+        #text{
+            color: white;
+            margin-top: 30px;
+            margin-left: 300px;
+        }
+         #regreso a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+        #regreso{
+            margin-top: 30px;
+            margin-left: 550px;
+        }
+
+        body{
+            background-color: rgb(255, 136, 0);
+            background-image: url('images/calabaza1.jpg');
+            background-size: contain; 
+            
+        }
+        #dibujo{
+            height: 300px;
+            width: 250px;
+        }
+        #dibujochido{
+            margin-top: 30px;
+            margin-left: 550px;
+        }
+
+    </style>
+
+    <script>
+        function Mostrar() {
+            const imagen = document.querySelector("img");
+            if (imagen.style.display === "none") {
+                imagen.style.display = "block";
+            } else {
+                imagen.style.display = "none";
+            }
+        }
+    </script>
+    
+</head>
+<body>
+    <section id="regreso">
+        <a href="index.html">Regresar al Inicio</a>
+        </section>
+        <h1 id="text"> Ejercicio 3: Mostrar y ocultar una imagen 🕯️ </h1>
+        
+        <section id="dibujochido">
+            <input id="boton" type="button" value="Ocultar Dibujo" onclick="Mostrar();">
+
+            <img id="dibujo" src="images/fnaf.jpeg" alt="noche">
+        </section>
+
+        <!--function Mostrar(){
+    if(document.getElementById('dibujo').style.display === 'none'){
+        document.getElementById('dibujo').style.display = 'block';
+        document.getElementById('boton').value = 'Ocultar Dibujo';
+    } else {
+        document.getElementById('dibujo').style.display = 'none';
+        document.getElementById('boton').value = 'Mostrar Dibujo';
+    }
+}
+ -->
+
+</body>
+</html>

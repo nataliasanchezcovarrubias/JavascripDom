@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1</title>
+    <style>
+        #text{
+            color: white;
+            margin-top: 30px;
+            margin-left: 300px;
+        }
+         #regreso a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+        #regreso{
+            margin-top: 30px;
+            margin-left: 550px;
+        }
+        #acomodacion{
+            margin-left: 450px;
+        }
+        section{
+            margin-left: 450px;
+            color: white;
+        }
+
+        body{
+            background-color: rgb(255, 136, 0);
+            background-image: url('images/calabaza1.jpg');
+            background-size: contain; 
+            
+        }
+
+    </style>
+    <script>
+        function cambiarFondo() {
+            const secciones = document.querySelectorAll("section");
+            secciones.forEach(seccion => {
+                seccion.style.backgroundColor = "green";
+            });
+        }
+    </script>
+</head>
+<body>
+    <article id="regreso">
+        <a href="index.html">Regresar al Inicio</a>
+        </article>
+        <h1 id="text"> Ejercicio 4: Cambiar el fondo de varias secciones 🕯️ </h1>
+
+        <section>
+            <h2>Frases que me gustan del libro</h2>
+            <p>El niño, el topo, el zorro y el caballo</p>
+        </section>
+        <section>
+            <h2>Frase 1</h2>
+            <p>Imaginate como seriamos si no tuvieramos miedo</p>
+        </section>
+        <section>
+            <h2>Frase 2</h2>
+            <p>Elejir como reaccionar a las cosas es una gran libertad que tenemos</p>
+        </section>
+
+        <button id="acomodacion" onclick="cambiarFondo()">Cambiar el Fondo</button>
+        
+    
+</body>
+</html>

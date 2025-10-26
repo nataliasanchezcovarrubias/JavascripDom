@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1</title>
+    <style>
+        body{
+            background-color: rgb(255, 136, 0);
+            background-image: url('images/calabaza1.jpg');
+            background-size: contain; 
+            
+        }
+        #regreso a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+        #regreso{
+            margin-top: 30px;
+            margin-left: 550px;
+        }
+        #texto{
+            margin-top: 30px;
+            margin-left: 550px;
+            color: white;
+            font-size: 20px;
+        }
+        #text{
+            color: white;
+            margin-top: 30px;
+            margin-left: 300px;
+        }
+    </style>
+    <script>
+        function cambiarTexto(){
+            document.getElementById('Original').innerHTML="Feliz halloween";
+        }
+    </script>
+</head>
+<body>
+    <section id="regreso">
+    <a href="index.html">Regresar al Inicio</a>
+    </section>
+    <h1 id="text"> Ejercicio 1: Cambiar el texto de un encabezado 🕯️ </h1>
+    <section id="texto" >
+        <h1 id="Original">Pagina original</h1>
+        <input type="button" value="cambiar texto" onclick="cambiarTexto()">
+    </section>
+</body>
+</html> 
